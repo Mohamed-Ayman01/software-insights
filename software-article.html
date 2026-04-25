@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Software Article - Role of Hardware in Organisation</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <h1 class="logo">Programming Insights</h1>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li>
+            <a href="software-article.html" class="active">Software Article</a>
+          </li>
+          <li><a href="hardware-article.html">Hardware Article</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="container">
+      <article class="article">
+        <header class="article-header">
+          <h1 id="articleTitle">Article Title</h1>
+          <p class="article-meta">
+            <span id="articleAuthor">Author</span> |
+            <span id="articleDate">Date</span> |
+            <span id="articleCategory" class="category">Category</span>
+          </p>
+        </header>
+
+        <div class="article-content" id="articleContent">
+          <!-- Content will be loaded here -->
+        </div>
+
+        <section class="feedback-section">
+          <h2>Share Your Requirements</h2>
+          <p>Please share any requirements or feedback about this article:</p>
+          <textarea
+            id="requirementsInput"
+            class="requirements-textarea"
+            placeholder="Enter your requirements or feedback here..."
+            rows="8"></textarea>
+          <button
+            class="btn btn-primary"
+            onclick="saveRequirements('software')">
+            Save Requirements
+          </button>
+          <p id="saveMessage" class="save-message"></p>
+        </section>
+      </article>
+    </div>
+
+    <footer>
+      <p>&copy; 2024 Programming Articles. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        loadArticle("software");
+        loadRequirements("software");
+      });
+    </script>
+  </body>
+</html>
